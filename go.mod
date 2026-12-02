@@ -1,6 +1,6 @@
 module github.com/shatteredsilicon/qan-api
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/agtorre/gocolorize v1.0.0
