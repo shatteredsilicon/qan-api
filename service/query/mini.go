@@ -248,19 +248,6 @@ func (m *Mini) Parse(fingerprint, example, defaultDb string, isPg bool) (QueryIn
 		return m.usePerl(query, q, err)
 	}
 
-	if defaultDb != "" {
-		for n, t := range q.Tables {
-			if t.Db == "" {
-				q.Tables[n].Db = defaultDb
-			}
-		}
-		for n, t := range q.Procedures {
-			if t.DB == "" {
-				q.Procedures[n].DB = defaultDb
-			}
-		}
-	}
-
 	return q, nil
 }
 
