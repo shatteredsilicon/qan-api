@@ -1,6 +1,6 @@
 module github.com/shatteredsilicon/qan-api
 
-go 1.25.10
+go 1.27.4
 
 require (
 	github.com/agtorre/gocolorize v1.0.0
@@ -12,15 +12,16 @@ require (
 	github.com/nu7hatch/gouuid v0.0.0-20131221200532-179d4d0c4d8d
 	github.com/pganalyze/pg_query_go/v6 v6.1.0
 	github.com/pkg/errors v0.9.1
+	github.com/revel/cmd v1.1.2
 	github.com/revel/config v1.1.0
 	github.com/revel/modules v1.1.0
 	github.com/revel/revel v1.1.0
 	github.com/shatteredsilicon/ssm v0.0.0-20260724113207-9833e2a5a328
 	github.com/stretchr/testify v1.11.1
-	golang.org/x/net v0.55.0
-	golang.org/x/tools v0.42.0
+	golang.org/x/net v0.62.0
+	golang.org/x/tools v0.49.0
 	gopkg.in/check.v1 v1.0.0-20201130134442-10cb98267c6c
-	vitess.io/vitess v0.23.3
+	vitess.io/vitess v0.23.7
 )
 
 require (
@@ -42,15 +43,21 @@ require (
 	github.com/rogpeppe/go-internal v1.14.1 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/xeonx/timeago v1.0.0-rc4 // indirect
-	golang.org/x/mod v0.33.0 // indirect
-	golang.org/x/sync v0.20.0 // indirect
-	golang.org/x/sys v0.45.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20260319201613-d00831a3d3e7 // indirect
-	google.golang.org/grpc v1.79.3 // indirect
-	google.golang.org/protobuf v1.36.11 // indirect
+	golang.org/x/mod v0.40.0 // indirect
+	golang.org/x/sync v0.22.0 // indirect
+	golang.org/x/sys v0.49.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20260831171406-18b4a7587f8a // indirect
+	google.golang.org/grpc v1.83.2 // indirect
+	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/natefinch/lumberjack.v2 v2.0.0 // indirect
 	gopkg.in/stack.v0 v0.0.0-20141108040640-9b43fcefddd0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
 replace gopkg.in/fsnotify.v1 v1.5.4 => github.com/fsnotify/fsnotify v1.5.4
+
+replace github.com/myesui/uuid v1.0.0 => github.com/google/uuid v1.5.0
+
+replace github.com/twinj/uuid v1.0.0 => github.com/google/uuid v1.4.0
+
+replace github.com/jinzhu/gorm v1.9.12 => github.com/jinzhu/gorm v1.9.16
